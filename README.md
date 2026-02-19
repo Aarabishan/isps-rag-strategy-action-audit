@@ -1,4 +1,4 @@
-# ISPS — Intelligent Strategic Plan Synchronization System (Strategy–Action Alignment)
+# 📌 ISPS — Intelligent Strategic Plan Synchronization System (Strategy–Action Alignment)
 
 ISPS is a Streamlit-based decision-support application that evaluates how well an organization's **Action Plan**
 is synchronized with its **Strategic Objectives (SOs)** using **semantic embeddings + Top-K retrieval (FAISS)**,
