@@ -1,0 +1,1265 @@
+@prefix ex: <http://example.org/isps#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+ex:Action_A001 a ex:Action ;
+    rdfs:label "A001" ;
+    ex:declaredPrimarySO ex:SO_SO1.1 ;
+    ex:declaredSecondarySO ex:SO_SO3.2 ;
+    ex:hasDeliverable "Current-state maps; bottleneck list" ;
+    ex:hasDescription "Conduct lean baseline assessment and value stream mapping for top 3 product families; identify bottlenecks and improvement backlog." ;
+    ex:hasLinkedKPIs "Line efficiency; Output per labor hour" ;
+    ex:hasTimeline "Q1" ;
+    ex:hasTitle "Lean baseline assessment for top 3 product families" ;
+    ex:isDeclaredMismatch false ;
+    ex:isLowConfidence false ;
+    ex:retrievedTop1SO ex:SO_SO1.1 ;
+    ex:top1Similarity 0.7275000214576721 .
+
+ex:Action_A002 a ex:Action ;
+    rdfs:label "A002" ;
+    ex:declaredPrimarySO ex:SO_SO1.1 ;
+    ex:declaredSecondarySO ex:SO_SO2.1 ;
+    ex:hasDeliverable "Standard work sheets; SOP boards" ;
+    ex:hasDescription "Create and publish standard work templates for critical operations and update SOP boards on lines." ;
+    ex:hasLinkedKPIs "Line efficiency; DHU" ;
+    ex:hasTimeline "Q1-Q2" ;
+    ex:hasTitle "Standard work templates for critical operations" ;
+    ex:isDeclaredMismatch false ;
+    ex:isLowConfidence false ;
+    ex:retrievedTop1SO ex:SO_SO1.1 ;
+    ex:top1Similarity 0.7020000219345093 .
+
+ex:Action_A003 a ex:Action ;
+    rdfs:label "A003" ;
+    ex:declaredPrimarySO ex:SO_SO1.1 ;
+    ex:declaredSecondarySO ex:SO_SO5.1 ;
+    ex:hasDeliverable "Balanced layouts; skill assignment plan" ;
+    ex:hasDescription "Perform recurring line balancing for top 5 styles per month including skill assignment recommendations." ;
+    ex:hasLinkedKPIs "Line efficiency; Output per labor hour" ;
+    ex:hasTimeline "Q1-Q4" ;
+    ex:hasTitle "Line balancing for top 5 styles/month" ;
+    ex:isDeclaredMismatch false ;
+    ex:isLowConfidence false ;
+    ex:retrievedTop1SO ex:SO_SO1.1 ;
+    ex:top1Similarity 0.6983000040054321 .
+
+ex:Action_A004 a ex:Action ;
+    rdfs:label "A004" ;
+    ex:declaredPrimarySO ex:SO_SO3.1 ;
+    ex:declaredSecondarySO ex:SO_SO1.1 ;
+    ex:hasDeliverable "Updated SMV database; weekly capacity view" ;
+    ex:hasDescription "Validate SMVs and update capacity model; provide weekly capacity view to planning." ;
+    ex:hasLinkedKPIs "Schedule adherence; OTD" ;
+    ex:hasTimeline "Q1-Q2" ;
+    ex:hasTitle "SMV validation and capacity model update" ;
+    ex:isDeclaredMismatch true ;
+    ex:isLowConfidence false ;
+    ex:retrievedTop1SO ex:SO_SO1.2 ;
+    ex:top1Similarity 0.660099983215332 .
+
+ex:Action_A005 a ex:Action ;
+    rdfs:label "A005" ;
+    ex:declaredPrimarySO ex:SO_SO1.1 ;
+    ex:declaredSecondarySO ex:SO_SO5.3 ;
+    ex:hasDeliverable "5S audit checklist; weekly scorecards" ;
+    ex:hasDescription "Implement 5S pilot on 8 lines and run weekly audits with scorecards." ;
+    ex:hasLinkedKPIs "Efficiency trend; Safety observations" ;
+    ex:hasTimeline "Q2" ;
+    ex:hasTitle "5S pilot on 8 lines" ;
+    ex:isDeclaredMismatch true ;
+    ex:isLowConfidence false ;
+    ex:retrievedTop1SO ex:SO_SO2.3 ;
+    ex:top1Similarity 0.597100019454956 .
+
+ex:Action_A006 a ex:Action ;
+    rdfs:label "A006" ;
+    ex:declaredPrimarySO ex:SO_SO1.3 ;
+    ex:declaredSecondarySO ex:SO_SO3.1 ;
+    ex:hasDeliverable "Tier meeting schedule; escalation rules" ;
+    ex:hasDescription "Establish tier meeting routine (line/area/plant) with escalation rules and standard KPI review." ;
+    ex:hasLinkedKPIs "OTD; DHU; Line efficiency" ;
+    ex:hasTimeline "Q2-Q4" ;
+    ex:hasTitle "Daily tier meeting routine" ;
+    ex:isDeclaredMismatch false ;
+    ex:isLowConfidence false ;
+    ex:retrievedTop1SO ex:SO_SO1.3 ;
+    ex:top1Similarity 0.7522000074386597 .
+
+ex:Action_A007 a ex:Action ;
+    rdfs:label "A007" ;
+    ex:declaredPrimarySO ex:SO_SO1.2 ;
+    ex:declaredSecondarySO ex:SO_SO3.3 ;
+    ex:hasDeliverable "Setup checklist; roles; before/after results" ;
+    ex:hasDescription "Reduce changeover time via setup kits, role clarity, and checklist; compare baseline vs after." ;
+    ex:hasLinkedKPIs "Changeover time; OTD" ;
+    ex:hasTimeline "Q2-Q3" ;
+    ex:hasTitle "Changeover time reduction" ;
+    ex:isDeclaredMismatch false ;
+    ex:isLowConfidence false ;
+    ex:retrievedTop1SO ex:SO_SO1.2 ;
+    ex:top1Similarity 0.7684000134468079 .
+
+ex:Action_A008 a ex:Action ;
+    rdfs:label "A008" ;
+    ex:declaredPrimarySO ex:SO_SO1.3 ;
+    ex:declaredSecondarySO ex:SO_SO3.2 ;
+    ex:hasDeliverable "Bottleneck list; closure log" ;
+    ex:hasDescription "Form rapid response team to resolve top bottlenecks with 48-hour closure discipline and tracking log." ;
+    ex:hasLinkedKPIs "Schedule adherence; Line efficiency" ;
+    ex:hasTimeline "Q2-Q4" ;
+    ex:hasTitle "Bottleneck rapid response team" ;
+    ex:isDeclaredMismatch false ;
+    ex:isLowConfidence false ;
+    ex:retrievedTop1SO ex:SO_SO1.3 ;
+    ex:top1Similarity 0.7206000089645386 .
+
+ex:Action_A009 a ex:Action ;
+    rdfs:label "A009" ;
+    ex:declaredPrimarySO ex:SO_SO1.3 ;
+    ex:declaredSecondarySO ex:SO_SO5.2 ;
+    ex:hasDeliverable "Posters; toolbox talk schedule" ;
+    ex:hasDescription "Run awareness campaign using posters and weekly toolbox talks to reinforce efficiency discipline (broad scope)." ;
+    ex:hasLinkedKPIs "Participation count (internal)" ;
+    ex:hasTimeline "Q3" ;
+    ex:hasTitle "Efficiency awareness campaign" ;
+    ex:isDeclaredMismatch true ;
+    ex:isLowConfidence false ;
+    ex:retrievedTop1SO ex:SO_SO1.4 ;
+    ex:top1Similarity 0.6133999824523926 .
+
+ex:Action_A010 a ex:Action ;
+    rdfs:label "A010" ;
+    ex:declaredPrimarySO ex:SO_SO4.3 ;
+    ex:declaredSecondarySO ex:SO_SO1.1 ;
+    ex:hasDeliverable "Quarterly benefits report" ;
+    ex:hasDescription "Track productivity improvements and estimate savings; publish quarterly benefits report." ;
+    ex:hasLinkedKPIs "Cost per unit (internal); Line efficiency" ;
+    ex:hasTimeline "Q2-Q4" ;
+    ex:hasTitle "Quarterly productivity benefits tracking" ;
+    ex:isDeclaredMismatch false ;
+    ex:isLowConfidence false ;
+    ex:retrievedTop1SO ex:SO_SO1.1 ;
+    ex:top1Similarity 0.6690999865531921 .
+
+ex:Action_A011 a ex:Action ;
+    rdfs:label "A011" ;
+    ex:declaredPrimarySO ex:SO_SO2.1 ;
+    ex:declaredSecondarySO ex:SO_NAN ;
+    ex:hasDeliverable "Defect catalogue" ;
+    ex:hasDescription "Create defect Pareto and defect library for top 10 defects with causes and fixes." ;
+    ex:hasLinkedKPIs "DHU" ;
+    ex:hasTimeline "Q1" ;
+    ex:hasTitle "Defect Pareto and defect library" ;
+    ex:isDeclaredMismatch false ;
+    ex:isLowConfidence false ;
+    ex:retrievedTop1SO ex:SO_SO2.1 ;
+    ex:top1Similarity 0.6712999939918518 .
+
+ex:Action_A012 a ex:Action ;
+    rdfs:label "A012" ;
+    ex:declaredPrimarySO ex:SO_SO2.1 ;
+    ex:declaredSecondarySO ex:SO_SO3.1 ;
+    ex:hasDeliverable "Checkpoint plan; escalation method" ;
+    ex:hasDescription "Implement inline quality checkpoints at critical operations with sampling rules and escalation." ;
+    ex:hasLinkedKPIs "DHU; AQL pass rate" ;
+    ex:hasTimeline "Q1-Q2" ;
+    ex:hasTitle "Inline quality checkpoints" ;
+    ex:isDeclaredMismatch false ;
+    ex:isLowConfidence false ;
+    ex:retrievedTop1SO ex:SO_SO2.1 ;
+    ex:top1Similarity 0.6510999798774719 .
+
+ex:Action_A013 a ex:Action ;
+    rdfs:label "A013" ;
+    ex:declaredPrimarySO ex:SO_SO2.2 ;
+    ex:declaredSecondarySO ex:SO_NAN ;
+    ex:hasDeliverable "RCA log; closure rate" ;
+    ex:hasDescription "Run weekly root cause analysis routine (5-Why) and track corrective action closure." ;
+    ex:hasLinkedKPIs "DHU; Rework rate" ;
+    ex:hasTimeline "Q1-Q4" ;
+    ex:hasTitle "Weekly RCA routine" ;
+    ex:isDeclaredMismatch false ;
+    ex:isLowConfidence false ;
+    ex:retrievedTop1SO ex:SO_SO2.2 ;
+    ex:top1Similarity 0.7376999855041504 .
+
+ex:Action_A014 a ex:Action ;
+    rdfs:label "A014" ;
+    ex:declaredPrimarySO ex:SO_SO5.1 ;
+    ex:declaredSecondarySO ex:SO_SO2.1 ;
+    ex:hasDeliverable "Training modules; attendance log" ;
+    ex:hasDescription "Deliver monthly quality training for new hires and refreshers; track attendance." ;
+    ex:hasLinkedKPIs "Training hours; DHU" ;
+    ex:hasTimeline "Q1-Q4" ;
+    ex:hasTitle "Monthly new hire quality training" ;
+    ex:isDeclaredMismatch true ;
+    ex:isLowConfidence false ;
+    ex:retrievedTop1SO ex:SO_SO1.2 ;
+    ex:top1Similarity 0.5609999895095825 .
+
+ex:Action_A015 a ex:Action ;
+    rdfs:label "A015" ;
+    ex:declaredPrimarySO ex:SO_SO2.3 ;
+    ex:declaredSecondarySO ex:SO_NAN ;
+    ex:hasDeliverable "Mock audit checklist; readiness score" ;
+    ex:hasDescription "Run mock AQL drills and readiness scoring; improve audit discipline." ;
+    ex:hasLinkedKPIs "AQL pass rate" ;
+    ex:hasTimeline "Q2-Q4" ;
+    ex:hasTitle "End-line audit readiness drills" ;
+    ex:isDeclaredMismatch false ;
+    ex:isLowConfidence false ;
+    ex:retrievedTop1SO ex:SO_SO2.3 ;
+    ex:top1Similarity 0.7462000250816345 .
+
+ex:Action_A016 a ex:Action ;
+    rdfs:label "A016" ;
+    ex:declaredPrimarySO ex:SO_SO2.2 ;
+    ex:declaredSecondarySO ex:SO_SO1.1 ;
+    ex:hasDeliverable "Sprint report; before/after metrics" ;
+    ex:hasDescription "Run 2-week rework reduction sprints on worst lines; publish before/after report." ;
+    ex:hasLinkedKPIs "Rework rate; DHU" ;
+    ex:hasTimeline "Q2-Q4" ;
+    ex:hasTitle "Rework reduction sprint" ;
+    ex:isDeclaredMismatch true ;
+    ex:isLowConfidence false ;
+    ex:retrievedTop1SO ex:SO_SO1.2 ;
+    ex:top1Similarity 0.669700026512146 .
+
+ex:Action_A017 a ex:Action ;
+    rdfs:label "A017" ;
+    ex:declaredPrimarySO ex:SO_SO2.1 ;
+    ex:declaredSecondarySO ex:SO_SO1.2 ;
+    ex:hasDeliverable "Machine setting checklist" ;
+    ex:hasDescription "Standardize machine settings checklist for critical operations to reduce defects variability." ;
+    ex:hasLinkedKPIs "DHU" ;
+    ex:hasTimeline "Q2" ;
+    ex:hasTitle "Critical machine setting checklist" ;
+    ex:isDeclaredMismatch false ;
+    ex:isLowConfidence false ;
+    ex:retrievedTop1SO ex:SO_SO1.2 ;
+    ex:top1Similarity 0.6420000195503235 .
+
+ex:Action_A018 a ex:Action ;
+    rdfs:label "A018" ;
+    ex:declaredPrimarySO ex:SO_SO2.3 ;
+    ex:declaredSecondarySO ex:SO_SO3.3 ;
+    ex:hasDeliverable "Response templates; CAPA format" ;
+    ex:hasDescription "Create templates and CAPA structure for handling buyer complaints and closures." ;
+    ex:hasLinkedKPIs "Complaint closure time" ;
+    ex:hasTimeline "Q3" ;
+    ex:hasTitle "Buyer complaint response playbook" ;
+    ex:isDeclaredMismatch false ;
+    ex:isLowConfidence false ;
+    ex:retrievedTop1SO ex:SO_SO2.3 ;
+    ex:top1Similarity 0.7293000221252441 .
+
+ex:Action_A019 a ex:Action ;
+    rdfs:label "A019" ;
+    ex:declaredPrimarySO ex:SO_SO7.2 ;
+    ex:declaredSecondarySO ex:SO_SO2.1 ;
+    ex:hasDeliverable "Dashboard page" ;
+    ex:hasDescription "Build Streamlit dashboard section for DHU, rework, and defect types with filters." ;
+    ex:hasLinkedKPIs "DHU; Rework rate; Adoption" ;
+    ex:hasTimeline "Q3-Q4" ;
+    ex:hasTitle "Quality dashboard page" ;
+    ex:isDeclaredMismatch false ;
+    ex:isLowConfidence false ;
+    ex:retrievedTop1SO ex:SO_SO7.2 ;
+    ex:top1Similarity 0.6327000260353088 .
+
+ex:Action_A020 a ex:Action ;
+    rdfs:label "A020" ;
+    ex:declaredPrimarySO ex:SO_SO4.3 ;
+    ex:declaredSecondarySO ex:SO_SO2.3 ;
+    ex:hasDeliverable "Trial note" ;
+    ex:hasDescription "Proposal to reduce final inspection sampling during peak weeks to save time; risk to AQL." ;
+    ex:hasLinkedKPIs "None/unclear" ;
+    ex:hasTimeline "Q4" ;
+    ex:hasTitle "Reduce inspection sampling during peak weeks (proposal)" ;
+    ex:isDeclaredMismatch false ;
+    ex:isLowConfidence false ;
+    ex:retrievedTop1SO ex:SO_SO2.3 ;
+    ex:top1Similarity 0.5803999900817871 .
+
+ex:Action_A021 a ex:Action ;
+    rdfs:label "A021" ;
+    ex:declaredPrimarySO ex:SO_SO3.1 ;
+    ex:declaredSecondarySO ex:SO_NAN ;
+    ex:hasDeliverable "SOP; exceptions flow" ;
+    ex:hasDescription "Define plan freeze window rules, exceptions flow, and change request governance." ;
+    ex:hasLinkedKPIs "Schedule adherence; OTD" ;
+    ex:hasTimeline "Q1" ;
+    ex:hasTitle "Plan freeze window policy" ;
+    ex:isDeclaredMismatch false ;
+    ex:isLowConfidence false ;
+    ex:retrievedTop1SO ex:SO_SO3.1 ;
+    ex:top1Similarity 0.7357000112533569 .
+
+ex:Action_A022 a ex:Action ;
+    rdfs:label "A022" ;
+    ex:declaredPrimarySO ex:SO_SO3.1 ;
+    ex:declaredSecondarySO ex:SO_NAN ;
+    ex:hasDeliverable "Variance log; escalation actions" ;
+    ex:hasDescription "Review daily plan vs actual by line and maintain variance log with escalation actions." ;
+    ex:hasLinkedKPIs "Schedule adherence" ;
+    ex:hasTimeline "Q1-Q4" ;
+    ex:hasTitle "Daily plan vs actual review" ;
+    ex:isDeclaredMismatch true ;
+    ex:isLowConfidence false ;
+    ex:retrievedTop1SO ex:SO_SO1.1 ;
+    ex:top1Similarity 0.5929999947547913 .
+
+ex:Action_A023 a ex:Action ;
+    rdfs:label "A023" ;
+    ex:declaredPrimarySO ex:SO_SO3.2 ;
+    ex:declaredSecondarySO ex:SO_SO1.3 ;
+    ex:hasDeliverable "WIP limits; visual controls" ;
+    ex:hasDescription "Implement WIP caps between operations with visual controls to reduce lead time and congestion." ;
+    ex:hasLinkedKPIs "Lead time; OTD" ;
+    ex:hasTimeline "Q2" ;
+    ex:hasTitle "WIP cap policy" ;
+    ex:isDeclaredMismatch false ;
+    ex:isLowConfidence false ;
+    ex:retrievedTop1SO ex:SO_SO3.2 ;
+    ex:top1Similarity 0.7211999893188477 .
+
+ex:Action_A024 a ex:Action ;
+    rdfs:label "A024" ;
+    ex:declaredPrimarySO ex:SO_SO3.2 ;
+    ex:declaredSecondarySO ex:SO_NAN ;
+    ex:hasDeliverable "Aging tracker; response playbook" ;
+    ex:hasDescription "Track WIP aging and bottleneck aging thresholds; trigger response actions." ;
+    ex:hasLinkedKPIs "Lead time; OTD" ;
+    ex:hasTimeline "Q2-Q3" ;
+    ex:hasTitle "Bottleneck aging tracker" ;
+    ex:isDeclaredMismatch false ;
+    ex:isLowConfidence false ;
+    ex:retrievedTop1SO ex:SO_SO3.2 ;
+    ex:top1Similarity 0.6161999702453613 .
+
+ex:Action_A025 a ex:Action ;
+    rdfs:label "A025" ;
+    ex:declaredPrimarySO ex:SO_SO3.3 ;
+    ex:declaredSecondarySO ex:SO_NAN ;
+    ex:hasDeliverable "Milestone tracking sheet" ;
+    ex:hasDescription "Pilot critical path tracking for top 10 orders/month with milestone monitoring." ;
+    ex:hasLinkedKPIs "OTD" ;
+    ex:hasTimeline "Q2-Q4" ;
+    ex:hasTitle "Critical path tracker for key orders" ;
+    ex:isDeclaredMismatch false ;
+    ex:isLowConfidence false ;
+    ex:retrievedTop1SO ex:SO_SO3.3 ;
+    ex:top1Similarity 0.739300012588501 .
+
+ex:Action_A026 a ex:Action ;
+    rdfs:label "A026" ;
+    ex:declaredPrimarySO ex:SO_SO3.3 ;
+    ex:declaredSecondarySO ex:SO_SO6.1 ;
+    ex:hasDeliverable "Escalation matrix; decision criteria" ;
+    ex:hasDescription "Create alternate sourcing and escalation rules for supplier delays and track incidents." ;
+    ex:hasLinkedKPIs "OTD risk incidents (internal)" ;
+    ex:hasTimeline "Q2" ;
+    ex:hasTitle "Supplier delay response plan" ;
+    ex:isDeclaredMismatch false ;
+    ex:isLowConfidence false ;
+    ex:retrievedTop1SO ex:SO_SO3.3 ;
+    ex:top1Similarity 0.7857999801635742 .
+
+ex:Action_A027 a ex:Action ;
+    rdfs:label "A027" ;
+    ex:declaredPrimarySO ex:SO_SO3.1 ;
+    ex:declaredSecondarySO ex:SO_SO1.1 ;
+    ex:hasDeliverable "Weekly capacity plan per line" ;
+    ex:hasDescription "Refresh capacity planning weekly using updated SMVs from A004." ;
+    ex:hasLinkedKPIs "Schedule adherence" ;
+    ex:hasTimeline "Q2" ;
+    ex:hasTitle "Capacity planning refresh using SMV" ;
+    ex:isDeclaredMismatch true ;
+    ex:isLowConfidence false ;
+    ex:retrievedTop1SO ex:SO_SO1.2 ;
+    ex:top1Similarity 0.6395999789237976 .
+
+ex:Action_A028 a ex:Action ;
+    rdfs:label "A028" ;
+    ex:declaredPrimarySO ex:SO_SO3.3 ;
+    ex:declaredSecondarySO ex:SO_SO5.1 ;
+    ex:hasDeliverable "Peak season playbook" ;
+    ex:hasDescription "Document peak season rules for overtime and cross-skill deployment with approvals." ;
+    ex:hasLinkedKPIs "OTD; Absenteeism" ;
+    ex:hasTimeline "Q3" ;
+    ex:hasTitle "Peak season playbook" ;
+    ex:isDeclaredMismatch true ;
+    ex:isLowConfidence false ;
+    ex:retrievedTop1SO ex:SO_SO1.2 ;
+    ex:top1Similarity 0.5515000224113464 .
+
+ex:Action_A029 a ex:Action ;
+    rdfs:label "A029" ;
+    ex:declaredPrimarySO ex:SO_SO3.3 ;
+    ex:declaredSecondarySO ex:SO_NAN ;
+    ex:hasDeliverable "Checklist; weekly compliance log" ;
+    ex:hasDescription "Implement packing and documentation checklist; review weekly for shipment readiness." ;
+    ex:hasLinkedKPIs "OTD" ;
+    ex:hasTimeline "Q3-Q4" ;
+    ex:hasTitle "Logistics readiness checklist" ;
+    ex:isDeclaredMismatch false ;
+    ex:isLowConfidence false ;
+    ex:retrievedTop1SO ex:SO_SO3.3 ;
+    ex:top1Similarity 0.8263999819755554 .
+
+ex:Action_A030 a ex:Action ;
+    rdfs:label "A030" ;
+    ex:declaredPrimarySO ex:SO_SO3.1 ;
+    ex:declaredSecondarySO ex:SO_NAN ;
+    ex:hasDeliverable "Cause list; corrective actions" ;
+    ex:hasDescription "Conduct monthly OTD root-cause review (top 5 causes) and publish corrective actions." ;
+    ex:hasLinkedKPIs "OTD" ;
+    ex:hasTimeline "Q2-Q4" ;
+    ex:hasTitle "Monthly OTD root-cause review" ;
+    ex:isDeclaredMismatch true ;
+    ex:isLowConfidence false ;
+    ex:retrievedTop1SO ex:SO_SO1.2 ;
+    ex:top1Similarity 0.6351000070571899 .
+
+ex:Action_A031 a ex:Action ;
+    rdfs:label "A031" ;
+    ex:declaredPrimarySO ex:SO_SO4.1 ;
+    ex:declaredSecondarySO ex:SO_NAN ;
+    ex:hasDeliverable "Marker rules; improvement report" ;
+    ex:hasDescription "Improve marker efficiency for 3 fabrics; report before/after waste and utilization." ;
+    ex:hasLinkedKPIs "Fabric waste; Marker efficiency" ;
+    ex:hasTimeline "Q1-Q2" ;
+    ex:hasTitle "Marker efficiency improvement" ;
+    ex:isDeclaredMismatch false ;
+    ex:isLowConfidence false ;
+    ex:retrievedTop1SO ex:SO_SO4.1 ;
+    ex:top1Similarity 0.7350999712944031 .
+
+ex:Action_A032 a ex:Action ;
+    rdfs:label "A032" ;
+    ex:declaredPrimarySO ex:SO_SO4.1 ;
+    ex:declaredSecondarySO ex:SO_NAN ;
+    ex:hasDeliverable "Daily waste log" ;
+    ex:hasDescription "Standardize daily fabric waste measurement and reporting with a consistent log." ;
+    ex:hasLinkedKPIs "Fabric waste" ;
+    ex:hasTimeline "Q1" ;
+    ex:hasTitle "Fabric waste measurement standard" ;
+    ex:isDeclaredMismatch false ;
+    ex:isLowConfidence false ;
+    ex:retrievedTop1SO ex:SO_SO4.1 ;
+    ex:top1Similarity 0.6651999950408936 .
+
+ex:Action_A033 a ex:Action ;
+    rdfs:label "A033" ;
+    ex:declaredPrimarySO ex:SO_SO4.1 ;
+    ex:declaredSecondarySO ex:SO_SO6.3 ;
+    ex:hasDeliverable "Scrap controls; tracking log" ;
+    ex:hasDescription "Reduce trims and packaging scrap with controls and tracking." ;
+    ex:hasLinkedKPIs "Scrap rate" ;
+    ex:hasTimeline "Q2-Q3" ;
+    ex:hasTitle "Trims and packaging scrap reduction" ;
+    ex:isDeclaredMismatch false ;
+    ex:isLowConfidence false ;
+    ex:retrievedTop1SO ex:SO_SO4.1 ;
+    ex:top1Similarity 0.6934000253677368 .
+
+ex:Action_A034 a ex:Action ;
+    rdfs:label "A034" ;
+    ex:declaredPrimarySO ex:SO_SO4.2 ;
+    ex:declaredSecondarySO ex:SO_SO6.3 ;
+    ex:hasDeliverable "Baseline report; quick wins list" ;
+    ex:hasDescription "Conduct energy baseline audit and identify quick wins (leaks, lighting, idle machines)." ;
+    ex:hasLinkedKPIs "Energy per garment (trend)" ;
+    ex:hasTimeline "Q1-Q2" ;
+    ex:hasTitle "Energy baseline audit and quick wins" ;
+    ex:isDeclaredMismatch false ;
+    ex:isLowConfidence false ;
+    ex:retrievedTop1SO ex:SO_SO4.2 ;
+    ex:top1Similarity 0.7885000109672546 .
+
+ex:Action_A035 a ex:Action ;
+    rdfs:label "A035" ;
+    ex:declaredPrimarySO ex:SO_SO4.2 ;
+    ex:declaredSecondarySO ex:SO_NAN ;
+    ex:hasDeliverable "Checklist; awareness materials" ;
+    ex:hasDescription "Implement switch-off policy and supervisor checklist to reduce idle running energy waste." ;
+    ex:hasLinkedKPIs "Energy per garment (trend)" ;
+    ex:hasTimeline "Q2" ;
+    ex:hasTitle "Switch-off policy for idle running" ;
+    ex:isDeclaredMismatch false ;
+    ex:isLowConfidence false ;
+    ex:retrievedTop1SO ex:SO_SO4.2 ;
+    ex:top1Similarity 0.829200029373169 .
+
+ex:Action_A036 a ex:Action ;
+    rdfs:label "A036" ;
+    ex:declaredPrimarySO ex:SO_SO4.3 ;
+    ex:declaredSecondarySO ex:SO_SO2.2 ;
+    ex:hasDeliverable "Monthly COPQ summary" ;
+    ex:hasDescription "Track cost of poor quality and rework costs; publish monthly COPQ summary." ;
+    ex:hasLinkedKPIs "COPQ; Rework rate" ;
+    ex:hasTimeline "Q2-Q4" ;
+    ex:hasTitle "Rework cost tracking (COPQ)" ;
+    ex:isDeclaredMismatch false ;
+    ex:isLowConfidence false ;
+    ex:retrievedTop1SO ex:SO_SO4.3 ;
+    ex:top1Similarity 0.7303000092506409 .
+
+ex:Action_A037 a ex:Action ;
+    rdfs:label "A037" ;
+    ex:declaredPrimarySO ex:SO_SO4.3 ;
+    ex:declaredSecondarySO ex:SO_SO1.1 ;
+    ex:hasDeliverable "Calculation sheet; monthly tracking" ;
+    ex:hasDescription "Build cost-per-minute/unit sheet to connect efficiency to unit cost and track monthly." ;
+    ex:hasLinkedKPIs "Cost per unit (internal)" ;
+    ex:hasTimeline "Q3" ;
+    ex:hasTitle "Efficiency-to-cost linkage sheet" ;
+    ex:isDeclaredMismatch false ;
+    ex:isLowConfidence false ;
+    ex:retrievedTop1SO ex:SO_SO4.3 ;
+    ex:top1Similarity 0.6559000015258789 .
+
+ex:Action_A038 a ex:Action ;
+    rdfs:label "A038" ;
+    ex:declaredPrimarySO ex:SO_SO4.1 ;
+    ex:declaredSecondarySO ex:SO_NAN ;
+    ex:hasDeliverable "Targets sheet; variance notes" ;
+    ex:hasDescription "Standardize consumption targets for top materials and review variances (broad scope)." ;
+    ex:hasLinkedKPIs "Material variance (internal)" ;
+    ex:hasTimeline "Q3-Q4" ;
+    ex:hasTitle "Standardize consumption targets" ;
+    ex:isDeclaredMismatch true ;
+    ex:isLowConfidence true ;
+    ex:retrievedTop1SO ex:SO_SO6.3 ;
+    ex:top1Similarity 0.5450000166893005 .
+
+ex:Action_A039 a ex:Action ;
+    rdfs:label "A039" ;
+    ex:declaredPrimarySO ex:SO_SO6.3 ;
+    ex:declaredSecondarySO ex:SO_SO4.1 ;
+    ex:hasDeliverable "Diversion report; signage" ;
+    ex:hasDescription "Refresh waste segregation program with bins and signage; report diversion monthly." ;
+    ex:hasLinkedKPIs "Waste diversion %" ;
+    ex:hasTimeline "Q2-Q4" ;
+    ex:hasTitle "Waste segregation program refresh" ;
+    ex:isDeclaredMismatch false ;
+    ex:isLowConfidence false ;
+    ex:retrievedTop1SO ex:SO_SO6.3 ;
+    ex:top1Similarity 0.5809999704360962 .
+
+ex:Action_A040 a ex:Action ;
+    rdfs:label "A040" ;
+    ex:declaredPrimarySO ex:SO_SO4.3 ;
+    ex:declaredSecondarySO ex:SO_SO1.2 ;
+    ex:hasDeliverable "Trial note" ;
+    ex:hasDescription "Proposal to delay preventive maintenance for non-critical machines to save cost; risk to downtime." ;
+    ex:hasLinkedKPIs "None/unclear" ;
+    ex:hasTimeline "Q3" ;
+    ex:hasTitle "Delay preventive maintenance to save cost (proposal)" ;
+    ex:isDeclaredMismatch false ;
+    ex:isLowConfidence false ;
+    ex:retrievedTop1SO ex:SO_SO1.2 ;
+    ex:top1Similarity 0.6198999881744385 .
+
+ex:Action_A041 a ex:Action ;
+    rdfs:label "A041" ;
+    ex:declaredPrimarySO ex:SO_SO5.1 ;
+    ex:declaredSecondarySO ex:SO_SO1.1 ;
+    ex:hasDeliverable "Skill matrix; gap analysis" ;
+    ex:hasDescription "Create operator and supervisor skill matrix and identify gaps." ;
+    ex:hasLinkedKPIs "Skill coverage %" ;
+    ex:hasTimeline "Q1" ;
+    ex:hasTitle "Skill matrix baseline" ;
+    ex:isDeclaredMismatch false ;
+    ex:isLowConfidence false ;
+    ex:retrievedTop1SO ex:SO_SO5.1 ;
+    ex:top1Similarity 0.6746000051498413 .
+
+ex:Action_A042 a ex:Action ;
+    rdfs:label "A042" ;
+    ex:declaredPrimarySO ex:SO_SO5.1 ;
+    ex:declaredSecondarySO ex:SO_SO3.3 ;
+    ex:hasDeliverable "Training calendar; tracking" ;
+    ex:hasDescription "Develop and execute cross-training plan prioritizing critical skills and tracking progress." ;
+    ex:hasLinkedKPIs "Training hours; Skill coverage %" ;
+    ex:hasTimeline "Q2-Q4" ;
+    ex:hasTitle "Cross-training plan" ;
+    ex:isDeclaredMismatch false ;
+    ex:isLowConfidence false ;
+    ex:retrievedTop1SO ex:SO_SO5.1 ;
+    ex:top1Similarity 0.642799973487854 .
+
+ex:Action_A043 a ex:Action ;
+    rdfs:label "A043" ;
+    ex:declaredPrimarySO ex:SO_SO5.2 ;
+    ex:declaredSecondarySO ex:SO_SO1.3 ;
+    ex:hasDeliverable "Coaching logs; competency checks" ;
+    ex:hasDescription "Conduct weekly supervisor coaching sessions with competency checks and logs." ;
+    ex:hasLinkedKPIs "Efficiency trend; DHU trend" ;
+    ex:hasTimeline "Q2-Q4" ;
+    ex:hasTitle "Supervisor coaching program" ;
+    ex:isDeclaredMismatch true ;
+    ex:isLowConfidence false ;
+    ex:retrievedTop1SO ex:SO_SO1.4 ;
+    ex:top1Similarity 0.6154000163078308 .
+
+ex:Action_A044 a ex:Action ;
+    rdfs:label "A044" ;
+    ex:declaredPrimarySO ex:SO_SO5.3 ;
+    ex:declaredSecondarySO ex:SO_NAN ;
+    ex:hasDeliverable "Safety walk checklist; near-miss log" ;
+    ex:hasDescription "Run weekly safety walks and near-miss reporting discipline with checklist and logs." ;
+    ex:hasLinkedKPIs "Near-miss count; Incident rate" ;
+    ex:hasTimeline "Q1-Q4" ;
+    ex:hasTitle "Weekly safety walks and near-miss reporting" ;
+    ex:isDeclaredMismatch false ;
+    ex:isLowConfidence false ;
+    ex:retrievedTop1SO ex:SO_SO5.3 ;
+    ex:top1Similarity 0.6061000227928162 .
+
+ex:Action_A045 a ex:Action ;
+    rdfs:label "A045" ;
+    ex:declaredPrimarySO ex:SO_SO5.3 ;
+    ex:declaredSecondarySO ex:SO_NAN ;
+    ex:hasDeliverable "Improved layouts; feedback summary" ;
+    ex:hasDescription "Improve ergonomics for top 5 workstations and collect before/after feedback." ;
+    ex:hasLinkedKPIs "Absenteeism; Safety observations" ;
+    ex:hasTimeline "Q2-Q3" ;
+    ex:hasTitle "Ergonomics improvements" ;
+    ex:isDeclaredMismatch true ;
+    ex:isLowConfidence false ;
+    ex:retrievedTop1SO ex:SO_SO1.1 ;
+    ex:top1Similarity 0.5741000175476074 .
+
+ex:Action_A046 a ex:Action ;
+    rdfs:label "A046" ;
+    ex:declaredPrimarySO ex:SO_SO5.2 ;
+    ex:declaredSecondarySO ex:SO_NAN ;
+    ex:hasDeliverable "Retention drivers; proposal" ;
+    ex:hasDescription "Identify attendance/retention root causes and propose incentive or support actions." ;
+    ex:hasLinkedKPIs "Absenteeism %" ;
+    ex:hasTimeline "Q2" ;
+    ex:hasTitle "Attendance and retention mini-plan" ;
+    ex:isDeclaredMismatch true ;
+    ex:isLowConfidence false ;
+    ex:retrievedTop1SO ex:SO_SO5.4 ;
+    ex:top1Similarity 0.6880000233650208 .
+
+ex:Action_A047 a ex:Action ;
+    rdfs:label "A047" ;
+    ex:declaredPrimarySO ex:SO_SO5.1 ;
+    ex:declaredSecondarySO ex:SO_SO2.1 ;
+    ex:hasDeliverable "Onboarding checklist; quiz" ;
+    ex:hasDescription "Improve onboarding checklist with safety and quality focus; include quiz to validate learning." ;
+    ex:hasLinkedKPIs "Training hours; DHU trend" ;
+    ex:hasTimeline "Q1-Q2" ;
+    ex:hasTitle "Onboarding improvement (quality and safety)" ;
+    ex:isDeclaredMismatch true ;
+    ex:isLowConfidence false ;
+    ex:retrievedTop1SO ex:SO_SO5.3 ;
+    ex:top1Similarity 0.6604999899864197 .
+
+ex:Action_A048 a ex:Action ;
+    rdfs:label "A048" ;
+    ex:declaredPrimarySO ex:SO_SO5.2 ;
+    ex:declaredSecondarySO ex:SO_NAN ;
+    ex:hasDeliverable "Survey results; action notes" ;
+    ex:hasDescription "Run a short monthly engagement survey and track participation and key themes (generic)." ;
+    ex:hasLinkedKPIs "Participation rate (internal)" ;
+    ex:hasTimeline "Q3-Q4" ;
+    ex:hasTitle "Monthly engagement pulse survey" ;
+    ex:isDeclaredMismatch false ;
+    ex:isLowConfidence false ;
+    ex:retrievedTop1SO ex:SO_SO5.2 ;
+    ex:top1Similarity 0.5637000203132629 .
+
+ex:Action_A049 a ex:Action ;
+    rdfs:label "A049" ;
+    ex:declaredPrimarySO ex:SO_SO5.1 ;
+    ex:declaredSecondarySO ex:SO_SO2.2 ;
+    ex:hasDeliverable "Pre/post results; improvement notes" ;
+    ex:hasDescription "Measure training effectiveness using pre/post checks and adjust modules accordingly." ;
+    ex:hasLinkedKPIs "Training effectiveness score" ;
+    ex:hasTimeline "Q2-Q4" ;
+    ex:hasTitle "Training effectiveness measurement" ;
+    ex:isDeclaredMismatch false ;
+    ex:isLowConfidence false ;
+    ex:retrievedTop1SO ex:SO_SO5.1 ;
+    ex:top1Similarity 0.6604999899864197 .
+
+ex:Action_A050 a ex:Action ;
+    rdfs:label "A050" ;
+    ex:declaredPrimarySO ex:SO_SO5.3 ;
+    ex:declaredSecondarySO ex:SO_SO6.1 ;
+    ex:hasDeliverable "Checklist; closure log" ;
+    ex:hasDescription "Maintain monthly safety audit readiness checklist and track corrective action closure." ;
+    ex:hasLinkedKPIs "Audit readiness score" ;
+    ex:hasTimeline "Q2-Q4" ;
+    ex:hasTitle "Safety audit readiness checklist" ;
+    ex:isDeclaredMismatch false ;
+    ex:isLowConfidence false ;
+    ex:retrievedTop1SO ex:SO_SO5.3 ;
+    ex:top1Similarity 0.6869999766349792 .
+
+ex:Action_A051 a ex:Action ;
+    rdfs:label "A051" ;
+    ex:declaredPrimarySO ex:SO_SO6.1 ;
+    ex:declaredSecondarySO ex:SO_NAN ;
+    ex:hasDeliverable "Evidence folder structure; review schedule" ;
+    ex:hasDescription "Standardize audit evidence folders and review schedule to improve audit readiness." ;
+    ex:hasLinkedKPIs "Audit score/pass rate" ;
+    ex:hasTimeline "Q1-Q2" ;
+    ex:hasTitle "Compliance documentation strengthening" ;
+    ex:isDeclaredMismatch false ;
+    ex:isLowConfidence false ;
+    ex:retrievedTop1SO ex:SO_SO6.1 ;
+    ex:top1Similarity 0.8256000280380249 .
+
+ex:Action_A052 a ex:Action ;
+    rdfs:label "A052" ;
+    ex:declaredPrimarySO ex:SO_SO6.2 ;
+    ex:declaredSecondarySO ex:SO_NAN ;
+    ex:hasDeliverable "Monthly checklist; training attendance" ;
+    ex:hasDescription "Run monthly chemical management checks and training; maintain checklist and attendance." ;
+    ex:hasLinkedKPIs "Chemical check completion %" ;
+    ex:hasTimeline "Q1-Q4" ;
+    ex:hasTitle "Chemical management checks and training" ;
+    ex:isDeclaredMismatch false ;
+    ex:isLowConfidence false ;
+    ex:retrievedTop1SO ex:SO_SO6.2 ;
+    ex:top1Similarity 0.6700999736785889 .
+
+ex:Action_A053 a ex:Action ;
+    rdfs:label "A053" ;
+    ex:declaredPrimarySO ex:SO_SO6.1 ;
+    ex:declaredSecondarySO ex:SO_NAN ;
+    ex:hasDeliverable "Screening checklist; records" ;
+    ex:hasDescription "Update supplier compliance screening checklist and record format; track completion." ;
+    ex:hasLinkedKPIs "Screening completion (internal)" ;
+    ex:hasTimeline "Q3" ;
+    ex:hasTitle "Supplier compliance screening checklist update" ;
+    ex:isDeclaredMismatch true ;
+    ex:isLowConfidence false ;
+    ex:retrievedTop1SO ex:SO_SO3.3 ;
+    ex:top1Similarity 0.6366000175476074 .
+
+ex:Action_A054 a ex:Action ;
+    rdfs:label "A054" ;
+    ex:declaredPrimarySO ex:SO_SO7.1 ;
+    ex:declaredSecondarySO ex:SO_SO1.2 ;
+    ex:hasDeliverable "Reason code list; capture method" ;
+    ex:hasDescription "Implement downtime logging with reason codes via simple form and capture completeness." ;
+    ex:hasLinkedKPIs "Downtime reasons captured %; Data completeness" ;
+    ex:hasTimeline "Q1-Q2" ;
+    ex:hasTitle "Downtime logging reason codes" ;
+    ex:isDeclaredMismatch false ;
+    ex:isLowConfidence false ;
+    ex:retrievedTop1SO ex:SO_SO7.1 ;
+    ex:top1Similarity 0.714900016784668 .
+
+ex:Action_A055 a ex:Action ;
+    rdfs:label "A055" ;
+    ex:declaredPrimarySO ex:SO_SO7.2 ;
+    ex:declaredSecondarySO ex:SO_SO3.1 ;
+    ex:hasDeliverable "Dashboard page; user guide" ;
+    ex:hasDescription "Build Streamlit dashboard for OTD, efficiency, and quality with filters and adoption tracking." ;
+    ex:hasLinkedKPIs "Adoption %; Data accuracy %" ;
+    ex:hasTimeline "Q2-Q3" ;
+    ex:hasTitle "Production KPI dashboard (Streamlit)" ;
+    ex:isDeclaredMismatch false ;
+    ex:isLowConfidence false ;
+    ex:retrievedTop1SO ex:SO_SO7.2 ;
+    ex:top1Similarity 0.7825000286102295 .
+
+ex:Action_A056 a ex:Action ;
+    rdfs:label "A056" ;
+    ex:declaredPrimarySO ex:SO_SO7.1 ;
+    ex:declaredSecondarySO ex:SO_SO3.2 ;
+    ex:hasDeliverable "Pilot report; scale plan" ;
+    ex:hasDescription "Pilot WIP tracking on 2 lines and produce scale plan based on results." ;
+    ex:hasLinkedKPIs "WIP traceability %; Lead time trend" ;
+    ex:hasTimeline "Q3" ;
+    ex:hasTitle "WIP tracking pilot (barcode/bundle) on 2 lines" ;
+    ex:isDeclaredMismatch false ;
+    ex:isLowConfidence false ;
+    ex:retrievedTop1SO ex:SO_SO3.2 ;
+    ex:top1Similarity 0.5756000280380249 .
+
+ex:Action_A057 a ex:Action ;
+    rdfs:label "A057" ;
+    ex:declaredPrimarySO ex:SO_SO7.3 ;
+    ex:declaredSecondarySO ex:SO_SO6.1 ;
+    ex:hasDeliverable "Written policy; sign-off" ;
+    ex:hasDescription "Create data governance mini-policy for access, retention, and versioning; obtain sign-off." ;
+    ex:hasLinkedKPIs "Data accuracy %; Access compliance" ;
+    ex:hasTimeline "Q3" ;
+    ex:hasTitle "Data governance mini-policy" ;
+    ex:isDeclaredMismatch false ;
+    ex:isLowConfidence false ;
+    ex:retrievedTop1SO ex:SO_SO7.3 ;
+    ex:top1Similarity 0.798799991607666 .
+
+ex:Action_A058 a ex:Action ;
+    rdfs:label "A058" ;
+    ex:declaredPrimarySO ex:SO_SO7.2 ;
+    ex:declaredSecondarySO ex:SO_NAN ;
+    ex:hasDeliverable "Rollout note" ;
+    ex:hasDescription "Roll out a new internal messaging tool to improve communication speed (value unclear)." ;
+    ex:hasLinkedKPIs "None/unclear" ;
+    ex:hasTimeline "Q4" ;
+    ex:hasTitle "New messaging tool rollout (communication speed)" ;
+    ex:isDeclaredMismatch true ;
+    ex:isLowConfidence false ;
+    ex:retrievedTop1SO ex:SO_SO1.2 ;
+    ex:top1Similarity 0.6237999796867371 .
+
+ex:Action_A059 a ex:Action ;
+    rdfs:label "A059" ;
+    ex:declaredPrimarySO ex:SO_SO3.1 ;
+    ex:declaredSecondarySO ex:SO_SO7.2 ;
+    ex:hasDeliverable "Minutes; action list" ;
+    ex:hasDescription "Hold monthly alignment meeting and publish minutes and action list (generic governance)." ;
+    ex:hasLinkedKPIs "None/unclear" ;
+    ex:hasTimeline "Q2-Q4" ;
+    ex:hasTitle "Monthly cross-department alignment meeting" ;
+    ex:isDeclaredMismatch true ;
+    ex:isLowConfidence false ;
+    ex:retrievedTop1SO ex:SO_SO1.3 ;
+    ex:top1Similarity 0.590499997138977 .
+
+ex:Action_A060 a ex:Action ;
+    rdfs:label "A060" ;
+    ex:declaredPrimarySO ex:SO_NAN ;
+    ex:declaredSecondarySO ex:SO_NAN ;
+    ex:hasDeliverable "Refreshed visitor/reception area" ;
+    ex:hasDescription "Improve factory aesthetics (paint, signage, visitor area) with minimal KPI linkage." ;
+    ex:hasLinkedKPIs "nan" ;
+    ex:hasTimeline "Q3-Q4" ;
+    ex:hasTitle "Factory aesthetic improvements" ;
+    ex:isDeclaredMismatch true ;
+    ex:isLowConfidence false ;
+    ex:retrievedTop1SO ex:SO_SO1.2 ;
+    ex:top1Similarity 0.589900016784668 .
+
+ex:Action_A061 a ex:Action ;
+    rdfs:label "A061" ;
+    ex:declaredPrimarySO ex:SO_SO1.4 ;
+    ex:declaredSecondarySO ex:SO_SO7.2 ;
+    ex:hasDeliverable "Boards deployed on pilot lines; update routine" ;
+    ex:hasDescription "Introduce standard visual KPI boards for each line (efficiency, DHU, OTD risks) with daily updates and ownership." ;
+    ex:hasLinkedKPIs "KPI board update timeliness; Line efficiency; DHU" ;
+    ex:hasTimeline "Q2" ;
+    ex:hasTitle "Visual KPI boards by line (standard format)" ;
+    ex:isDeclaredMismatch false ;
+    ex:isLowConfidence false ;
+    ex:retrievedTop1SO ex:SO_SO1.4 ;
+    ex:top1Similarity 0.6262999773025513 .
+
+ex:Action_A062 a ex:Action ;
+    rdfs:label "A062" ;
+    ex:declaredPrimarySO ex:SO_SO1.4 ;
+    ex:declaredSecondarySO ex:SO_SO5.2 ;
+    ex:hasDeliverable "Kaizen reports; action tracker" ;
+    ex:hasDescription "Run monthly kaizen events focused on top losses (downtime, changeover, defect hotspots) with action closure tracking." ;
+    ex:hasLinkedKPIs "Kaizen events completed; Action closure rate" ;
+    ex:hasTimeline "Q2-Q4" ;
+    ex:hasTitle "Monthly Kaizen event calendar" ;
+    ex:isDeclaredMismatch false ;
+    ex:isLowConfidence false ;
+    ex:retrievedTop1SO ex:SO_SO1.4 ;
+    ex:top1Similarity 0.6855999827384949 .
+
+ex:Action_A063 a ex:Action ;
+    rdfs:label "A063" ;
+    ex:declaredPrimarySO ex:SO_SO2.4 ;
+    ex:declaredSecondarySO ex:SO_SO2.1 ;
+    ex:hasDeliverable "SOP; training; inspection logs" ;
+    ex:hasDescription "Create and implement incoming inspection SOP (sampling plan, defect classification) for fabric and trims." ;
+    ex:hasLinkedKPIs "Incoming inspection pass rate; Material-related defect share" ;
+    ex:hasTimeline "Q2" ;
+    ex:hasTitle "Incoming fabric/trims inspection SOP" ;
+    ex:isDeclaredMismatch false ;
+    ex:isLowConfidence false ;
+    ex:retrievedTop1SO ex:SO_SO2.4 ;
+    ex:top1Similarity 0.7766000032424927 .
+
+ex:Action_A064 a ex:Action ;
+    rdfs:label "A064" ;
+    ex:declaredPrimarySO ex:SO_SO2.4 ;
+    ex:declaredSecondarySO ex:SO_SO3.3 ;
+    ex:hasDeliverable "Supplier scorecards; CAPA log" ;
+    ex:hasDescription "Introduce monthly supplier quality scorecard and CAPA follow-up for high-risk suppliers." ;
+    ex:hasLinkedKPIs "Supplier defect rate; Supplier CAPA closure rate" ;
+    ex:hasTimeline "Q3-Q4" ;
+    ex:hasTitle "Supplier quality scorecard review" ;
+    ex:isDeclaredMismatch false ;
+    ex:isLowConfidence false ;
+    ex:retrievedTop1SO ex:SO_SO2.4 ;
+    ex:top1Similarity 0.6865000128746033 .
+
+ex:Action_A065 a ex:Action ;
+    rdfs:label "A065" ;
+    ex:declaredPrimarySO ex:SO_SO3.4 ;
+    ex:declaredSecondarySO ex:SO_SO3.1 ;
+    ex:hasDeliverable "Change log; approval workflow" ;
+    ex:hasDescription "Implement change-request log with approvals and impact checks (capacity, cost, delivery) before accepting changes." ;
+    ex:hasLinkedKPIs "Change requests processed within SLA; Late change requests" ;
+    ex:hasTimeline "Q2-Q4" ;
+    ex:hasTitle "Buyer change request log and approvals" ;
+    ex:isDeclaredMismatch false ;
+    ex:isLowConfidence false ;
+    ex:retrievedTop1SO ex:SO_SO3.4 ;
+    ex:top1Similarity 0.777400016784668 .
+
+ex:Action_A066 a ex:Action ;
+    rdfs:label "A066" ;
+    ex:declaredPrimarySO ex:SO_SO3.4 ;
+    ex:declaredSecondarySO ex:SO_SO3.3 ;
+    ex:hasDeliverable "Risk review minutes; mitigation tracker" ;
+    ex:hasDescription "Hold weekly order risk review (fabric delay, capacity, quality alerts) with mitigation actions and owners." ;
+    ex:hasLinkedKPIs "Order risk closures; OTD" ;
+    ex:hasTimeline "Q2-Q4" ;
+    ex:hasTitle "Weekly order risk review (cross-functional)" ;
+    ex:isDeclaredMismatch true ;
+    ex:isLowConfidence false ;
+    ex:retrievedTop1SO ex:SO_SO2.4 ;
+    ex:top1Similarity 0.6998999714851379 .
+
+ex:Action_A067 a ex:Action ;
+    rdfs:label "A067" ;
+    ex:declaredPrimarySO ex:SO_SO4.4 ;
+    ex:declaredSecondarySO ex:SO_SO3.1 ;
+    ex:hasDeliverable "Min-max list; cycle count reports" ;
+    ex:hasDescription "Define min-max levels and run cycle counting for key consumables/spares to reduce stock-outs and rush buys." ;
+    ex:hasLinkedKPIs "Stock-out incidents; Inventory accuracy" ;
+    ex:hasTimeline "Q3" ;
+    ex:hasTitle "Min-max and cycle count for consumables/spares" ;
+    ex:isDeclaredMismatch false ;
+    ex:isLowConfidence false ;
+    ex:retrievedTop1SO ex:SO_SO4.4 ;
+    ex:top1Similarity 0.7422000169754028 .
+
+ex:Action_A068 a ex:Action ;
+    rdfs:label "A068" ;
+    ex:declaredPrimarySO ex:SO_SO4.4 ;
+    ex:declaredSecondarySO ex:SO_SO4.3 ;
+    ex:hasDeliverable "Variance report; actions list" ;
+    ex:hasDescription "Track purchase price variance for selected categories (trims, packaging, consumables) with monthly review." ;
+    ex:hasLinkedKPIs "Purchase price variance; Rush purchase rate" ;
+    ex:hasTimeline "Q3-Q4" ;
+    ex:hasTitle "Purchase price variance tracking" ;
+    ex:isDeclaredMismatch false ;
+    ex:isLowConfidence false ;
+    ex:retrievedTop1SO ex:SO_SO4.4 ;
+    ex:top1Similarity 0.6215999722480774 .
+
+ex:Action_A069 a ex:Action ;
+    rdfs:label "A069" ;
+    ex:declaredPrimarySO ex:SO_SO5.4 ;
+    ex:declaredSecondarySO ex:SO_SO5.2 ;
+    ex:hasDeliverable "Program plan; attendance; summary" ;
+    ex:hasDescription "Pilot wellbeing program (health sessions, grievance follow-up, basic support services) and document outcomes." ;
+    ex:hasLinkedKPIs "Turnover rate; Engagement participation rate" ;
+    ex:hasTimeline "Q3-Q4" ;
+    ex:hasTitle "Worker wellbeing program (pilot)" ;
+    ex:isDeclaredMismatch false ;
+    ex:isLowConfidence false ;
+    ex:retrievedTop1SO ex:SO_SO5.4 ;
+    ex:top1Similarity 0.8050000071525574 .
+
+ex:Action_A070 a ex:Action ;
+    rdfs:label "A070" ;
+    ex:declaredPrimarySO ex:SO_SO5.4 ;
+    ex:declaredSecondarySO ex:SO_SO1.1 ;
+    ex:hasDeliverable "Recognition events; criteria" ;
+    ex:hasDescription "Introduce quarterly recognition for best improvements in DHU and efficiency with transparent criteria." ;
+    ex:hasLinkedKPIs "Recognition events; Line efficiency; DHU" ;
+    ex:hasTimeline "Q3-Q4" ;
+    ex:hasTitle "Recognition program for best line performance" ;
+    ex:isDeclaredMismatch true ;
+    ex:isLowConfidence false ;
+    ex:retrievedTop1SO ex:SO_SO1.4 ;
+    ex:top1Similarity 0.6639000177383423 .
+
+ex:Action_A071 a ex:Action ;
+    rdfs:label "A071" ;
+    ex:declaredPrimarySO ex:SO_SO6.4 ;
+    ex:declaredSecondarySO ex:SO_SO6.3 ;
+    ex:hasDeliverable "Sub-meters live; monthly report" ;
+    ex:hasDescription "Install/enable water sub-meters for high-consumption areas and start monthly reporting by section." ;
+    ex:hasLinkedKPIs "Water usage per unit; Sub-meter coverage" ;
+    ex:hasTimeline "Q2-Q3" ;
+    ex:hasTitle "Water sub-metering by section" ;
+    ex:isDeclaredMismatch false ;
+    ex:isLowConfidence false ;
+    ex:retrievedTop1SO ex:SO_SO6.4 ;
+    ex:top1Similarity 0.6359999775886536 .
+
+ex:Action_A072 a ex:Action ;
+    rdfs:label "A072" ;
+    ex:declaredPrimarySO ex:SO_SO6.4 ;
+    ex:declaredSecondarySO ex:SO_SO6.1 ;
+    ex:hasDeliverable "Testing schedule; compliance logs" ;
+    ex:hasDescription "Create wastewater testing schedule, maintain compliance logs, and track corrective actions for any deviations." ;
+    ex:hasLinkedKPIs "Wastewater test compliance rate; Non-conformance count" ;
+    ex:hasTimeline "Q2-Q4" ;
+    ex:hasTitle "Wastewater testing schedule and logs" ;
+    ex:isDeclaredMismatch false ;
+    ex:isLowConfidence false ;
+    ex:retrievedTop1SO ex:SO_SO6.4 ;
+    ex:top1Similarity 0.6037999987602234 .
+
+ex:Action_A073 a ex:Action ;
+    rdfs:label "A073" ;
+    ex:declaredPrimarySO ex:SO_SO7.4 ;
+    ex:declaredSecondarySO ex:SO_SO6.3 ;
+    ex:hasDeliverable "Reporting template; monthly export" ;
+    ex:hasDescription "Build an automated ESG reporting template (energy, water, waste) with standardized definitions and monthly export." ;
+    ex:hasLinkedKPIs "Report timeliness; ESG reporting completeness" ;
+    ex:hasTimeline "Q3-Q4" ;
+    ex:hasTitle "Automated ESG reporting template" ;
+    ex:isDeclaredMismatch false ;
+    ex:isLowConfidence false ;
+    ex:retrievedTop1SO ex:SO_SO6.3 ;
+    ex:top1Similarity 0.7369999885559082 .
+
+ex:Action_A074 a ex:Action ;
+    rdfs:label "A074" ;
+    ex:declaredPrimarySO ex:SO_SO7.3 ;
+    ex:declaredSecondarySO ex:SO_SO7.2 ;
+    ex:hasDeliverable "Validation rules; error log" ;
+    ex:hasDescription "Implement validation checks (missing values, outliers, date consistency) for dashboard datasets." ;
+    ex:hasLinkedKPIs "Data accuracy rate; Data quality score" ;
+    ex:hasTimeline "Q3" ;
+    ex:hasTitle "Data quality validation rules for dashboards" ;
+    ex:isDeclaredMismatch false ;
+    ex:isLowConfidence false ;
+    ex:retrievedTop1SO ex:SO_SO7.2 ;
+    ex:top1Similarity 0.6053000092506409 .
+
+ex:Action_A075 a ex:Action ;
+    rdfs:label "A075" ;
+    ex:declaredPrimarySO ex:SO_SO7.1 ;
+    ex:declaredSecondarySO ex:SO_SO3.2 ;
+    ex:hasDeliverable "Scaled tracking; adoption report" ;
+    ex:hasDescription "Scale WIP tracking pilot from 2 to 6 lines with training and weekly adoption review." ;
+    ex:hasLinkedKPIs "WIP traceability coverage; Lead time trend" ;
+    ex:hasTimeline "Q4" ;
+    ex:hasTitle "Expand barcode WIP tracking to 6 lines" ;
+    ex:isDeclaredMismatch false ;
+    ex:isLowConfidence true ;
+    ex:retrievedTop1SO ex:SO_SO7.1 ;
+    ex:top1Similarity 0.4187000095844269 .
+
+ex:Action_A076 a ex:Action ;
+    rdfs:label "A076" ;
+    ex:declaredPrimarySO ex:SO_SO7.4 ;
+    ex:declaredSecondarySO ex:SO_SO6.1 ;
+    ex:hasDeliverable "Checklist; evidence folder links" ;
+    ex:hasDescription "Implement a simple mobile-friendly checklist for capturing audit evidence photos/records and organizing by topic." ;
+    ex:hasLinkedKPIs "Documentation completeness; Audit evidence availability" ;
+    ex:hasTimeline "Q4" ;
+    ex:hasTitle "Mobile checklist for audit evidence capture" ;
+    ex:isDeclaredMismatch false ;
+    ex:isLowConfidence false ;
+    ex:retrievedTop1SO ex:SO_SO6.1 ;
+    ex:top1Similarity 0.6823999881744385 .
+
+ex:Action_A077 a ex:Action ;
+    rdfs:label "A077" ;
+    ex:declaredPrimarySO ex:SO_SO1.2 ;
+    ex:declaredSecondarySO ex:SO_SO7.1 ;
+    ex:hasDeliverable "Pilot checklist; before/after downtime" ;
+    ex:hasDescription "Use downtime reason data to identify recurring failures and pilot a predictive maintenance checklist for one machine type." ;
+    ex:hasLinkedKPIs "Downtime minutes; Repeat downtime incidents" ;
+    ex:hasTimeline "Q4" ;
+    ex:hasTitle "Predictive maintenance pilot using downtime data" ;
+    ex:isDeclaredMismatch false ;
+    ex:isLowConfidence false ;
+    ex:retrievedTop1SO ex:SO_SO1.2 ;
+    ex:top1Similarity 0.6912999749183655 .
+
+ex:Action_A078 a ex:Action ;
+    rdfs:label "A078" ;
+    ex:declaredPrimarySO ex:SO_SO4.4 ;
+    ex:declaredSecondarySO ex:SO_SO1.2 ;
+    ex:hasDeliverable "Proposal note" ;
+    ex:hasDescription "Proposal to sharply reduce spare parts inventory levels to lower holding cost; potential risk of increased downtime." ;
+    ex:hasLinkedKPIs "None/unclear" ;
+    ex:hasTimeline "Q4" ;
+    ex:hasTitle "Reduce spare parts inventory to lower holding cost (proposal)" ;
+    ex:isDeclaredMismatch true ;
+    ex:isLowConfidence false ;
+    ex:retrievedTop1SO ex:SO_SO3.3 ;
+    ex:top1Similarity 0.6244999766349792 .
+
+ex:Action_A079 a ex:Action ;
+    rdfs:label "A079" ;
+    ex:declaredPrimarySO ex:SO_SO5.2 ;
+    ex:declaredSecondarySO ex:SO_NAN ;
+    ex:hasDeliverable "Session plan; attendance" ;
+    ex:hasDescription "Run quarterly sessions for cross-team communication and teamwork (generic capability support)." ;
+    ex:hasLinkedKPIs "Participation rate (internal)" ;
+    ex:hasTimeline "Q2-Q4" ;
+    ex:hasTitle "Quarterly team-building and communication sessions" ;
+    ex:isDeclaredMismatch true ;
+    ex:isLowConfidence false ;
+    ex:retrievedTop1SO ex:SO_SO1.3 ;
+    ex:top1Similarity 0.6021999716758728 .
+
+ex:Action_A080 a ex:Action ;
+    rdfs:label "A080" ;
+    ex:declaredPrimarySO ex:SO_NAN ;
+    ex:declaredSecondarySO ex:SO_NAN ;
+    ex:hasDeliverable "Updated visitor area" ;
+    ex:hasDescription "Upgrade reception/visitor branding elements (signage, displays) to enhance buyer visits; minimal KPI linkage." ;
+    ex:hasLinkedKPIs "nan" ;
+    ex:hasTimeline "Q3" ;
+    ex:hasTitle "Reception and visitor branding upgrade" ;
+    ex:isDeclaredMismatch true ;
+    ex:isLowConfidence false ;
+    ex:retrievedTop1SO ex:SO_SO3.4 ;
+    ex:top1Similarity 0.5778999924659729 .
+
+ex:SO_SO6.2 a ex:StrategicObjective ;
+    rdfs:label "SO6.2" ;
+    ex:hasMainSO "SO6" ;
+    ex:hasTheme "Sustainability & Compliance (ESG)" .
+
+ex:SO_SO7.4 a ex:StrategicObjective ;
+    rdfs:label "SO7.4" .
+
+ex:SO_SO7.3 a ex:StrategicObjective ;
+    rdfs:label "SO7.3" ;
+    ex:hasMainSO "SO7" ;
+    ex:hasTheme "Digital Transformation & Transparency" .
+
+ex:SO_SO3.4 a ex:StrategicObjective ;
+    rdfs:label "SO3.4" ;
+    ex:hasMainSO "SO3" ;
+    ex:hasTheme "On-Time Delivery & Planning Reliability" .
+
+ex:SO_SO4.2 a ex:StrategicObjective ;
+    rdfs:label "SO4.2" ;
+    ex:hasMainSO "SO4" ;
+    ex:hasTheme "Cost, Waste & Resource Efficiency" .
+
+ex:SO_SO5.4 a ex:StrategicObjective ;
+    rdfs:label "SO5.4" ;
+    ex:hasMainSO "SO5" ;
+    ex:hasTheme "People Capability, Engagement & Safety" .
+
+ex:SO_SO6.4 a ex:StrategicObjective ;
+    rdfs:label "SO6.4" ;
+    ex:hasMainSO "SO6" ;
+    ex:hasTheme "Sustainability & Compliance (ESG)" .
+
+ex:SO_SO2.2 a ex:StrategicObjective ;
+    rdfs:label "SO2.2" ;
+    ex:hasMainSO "SO2" ;
+    ex:hasTheme "Quality Leadership & Right-First-Time" .
+
+ex:SO_SO2.4 a ex:StrategicObjective ;
+    rdfs:label "SO2.4" ;
+    ex:hasMainSO "SO2" ;
+    ex:hasTheme "Quality Leadership & Right-First-Time" .
+
+ex:SO_SO4.4 a ex:StrategicObjective ;
+    rdfs:label "SO4.4" ;
+    ex:hasMainSO "SO4" ;
+    ex:hasTheme "Cost, Waste & Resource Efficiency" .
+
+ex:SO_SO7.1 a ex:StrategicObjective ;
+    rdfs:label "SO7.1" ;
+    ex:hasMainSO "SO7" ;
+    ex:hasTheme "Digital Transformation & Transparency" .
+
+ex:SO_SO1.4 a ex:StrategicObjective ;
+    rdfs:label "SO1.4" ;
+    ex:hasMainSO "SO1" ;
+    ex:hasTheme "Operational Excellence (Lean & Productivity)" .
+
+ex:SO_SO2.3 a ex:StrategicObjective ;
+    rdfs:label "SO2.3" ;
+    ex:hasMainSO "SO2" ;
+    ex:hasTheme "Quality Leadership & Right-First-Time" .
+
+ex:SO_SO5.3 a ex:StrategicObjective ;
+    rdfs:label "SO5.3" ;
+    ex:hasMainSO "SO5" ;
+    ex:hasTheme "People Capability, Engagement & Safety" .
+
+ex:SO_SO4.1 a ex:StrategicObjective ;
+    rdfs:label "SO4.1" ;
+    ex:hasMainSO "SO4" ;
+    ex:hasTheme "Cost, Waste & Resource Efficiency" .
+
+ex:SO_SO4.3 a ex:StrategicObjective ;
+    rdfs:label "SO4.3" ;
+    ex:hasMainSO "SO4" ;
+    ex:hasTheme "Cost, Waste & Resource Efficiency" .
+
+ex:SO_SO5.2 a ex:StrategicObjective ;
+    rdfs:label "SO5.2" ;
+    ex:hasMainSO "SO5" ;
+    ex:hasTheme "People Capability, Engagement & Safety" .
+
+ex:SO_SO6.3 a ex:StrategicObjective ;
+    rdfs:label "SO6.3" ;
+    ex:hasMainSO "SO6" ;
+    ex:hasTheme "Sustainability & Compliance (ESG)" .
+
+ex:SO_SO1.3 a ex:StrategicObjective ;
+    rdfs:label "SO1.3" ;
+    ex:hasMainSO "SO1" ;
+    ex:hasTheme "Operational Excellence (Lean & Productivity)" .
+
+ex:SO_SO3.2 a ex:StrategicObjective ;
+    rdfs:label "SO3.2" ;
+    ex:hasMainSO "SO3" ;
+    ex:hasTheme "On-Time Delivery & Planning Reliability" .
+
+ex:SO_SO6.1 a ex:StrategicObjective ;
+    rdfs:label "SO6.1" ;
+    ex:hasMainSO "SO6" ;
+    ex:hasTheme "Sustainability & Compliance (ESG)" .
+
+ex:SO_SO7.2 a ex:StrategicObjective ;
+    rdfs:label "SO7.2" ;
+    ex:hasMainSO "SO7" ;
+    ex:hasTheme "Digital Transformation & Transparency" .
+
+ex:SO_SO2.1 a ex:StrategicObjective ;
+    rdfs:label "SO2.1" ;
+    ex:hasMainSO "SO2" ;
+    ex:hasTheme "Quality Leadership & Right-First-Time" .
+
+ex:SO_SO5.1 a ex:StrategicObjective ;
+    rdfs:label "SO5.1" ;
+    ex:hasMainSO "SO5" ;
+    ex:hasTheme "People Capability, Engagement & Safety" .
+
+ex:SO_SO3.1 a ex:StrategicObjective ;
+    rdfs:label "SO3.1" ;
+    ex:hasMainSO "SO3" ;
+    ex:hasTheme "On-Time Delivery & Planning Reliability" .
+
+ex:SO_SO3.3 a ex:StrategicObjective ;
+    rdfs:label "SO3.3" ;
+    ex:hasMainSO "SO3" ;
+    ex:hasTheme "On-Time Delivery & Planning Reliability" .
+
+ex:SO_SO1.1 a ex:StrategicObjective ;
+    rdfs:label "SO1.1" ;
+    ex:hasMainSO "SO1" ;
+    ex:hasTheme "Operational Excellence (Lean & Productivity)" .
+
+ex:SO_SO1.2 a ex:StrategicObjective ;
+    rdfs:label "SO1.2" ;
+    ex:hasMainSO "SO1" ;
+    ex:hasTheme "Operational Excellence (Lean & Productivity)" .
+
+ex:SO_NAN a ex:StrategicObjective ;
+    rdfs:label "NAN" .
+

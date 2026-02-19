@@ -1,0 +1,22 @@
+Action_ID,System_Top1_SO,System_Top1_Score,Declared_Primary_SO,Declared_Secondary_SO,Recommendation_Target_SO,Target_Selection_Reason,Recommendation_Output,Model
+A038,SO6.3,0.5450000166893005,SO4.1,,SO4.1,Used declared Primary mapping because system confidence is low,"A) Match Explanation:
+This action aligns with the target SO ""Material Utilization and Scrap Reduction"" by standardizing consumption targets for top materials, review variances, using material variance (internal) to reduce fabric and trims waste through measurement discipline, marker efficiency improvements, and scrap controls. This aligns closely with the goal of reducing fabric and trims waste through this strategy.
+
+B) Improvement Recommendation:
+1) Diagnosis:
+- The action provides a clear rationale for standardizing consumption targets by using material variance (internal) to measure fabric and trim waste and improve efficiency in marker processing.
+- It is crucial for ensuring compliance with industry standards and reducing waste, which aligns with the objective of reducing waste.
+
+2) Improved Action:
+
+- Revised Title: Standardize Consumption Targets
+- Revised Description: Reducing fabric and trims waste through improved material variance (internal) and improved marker efficiency improvements.
+- Revised Timeline: Q3-Q4
+- Revised Deliverable:
+  * Standardized consumption targets sheet.
+  * Variance notes on changes to reduce waste.
+  * Material variance internal (internal).
+
+KPI Linkage:
+
+Not provided.",qwen2:0.5b

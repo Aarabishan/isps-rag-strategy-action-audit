@@ -1,0 +1,10 @@
+Action_ID,Action_Title,Strategic_Theme,Match_1_SO_ID,Match_1_SO_Title,Match_1_Score,Weak?
+A068,Purchase price variance tracking,"Cost, Waste & Resource Efficiency",SO4.4,Inventory & Procurement Cost Controls,0.6216,✅ OK
+A037,Efficiency-to-cost linkage sheet,"Cost, Waste & Resource Efficiency",SO4.3,Cost of Poor Quality and Cost Visibility,0.6559,✅ OK
+A032,Fabric waste measurement standard,"Cost, Waste & Resource Efficiency",SO4.1,Material Utilization and Scrap Reduction,0.6652,✅ OK
+A033,Trims and packaging scrap reduction,"Cost, Waste & Resource Efficiency",SO4.1,Material Utilization and Scrap Reduction,0.6934,✅ OK
+A036,Rework cost tracking (COPQ),"Cost, Waste & Resource Efficiency",SO4.3,Cost of Poor Quality and Cost Visibility,0.7303,✅ OK
+A031,Marker efficiency improvement,"Cost, Waste & Resource Efficiency",SO4.1,Material Utilization and Scrap Reduction,0.7351,✅ OK
+A067,Min-max and cycle count for consumables/spares,"Cost, Waste & Resource Efficiency",SO4.4,Inventory & Procurement Cost Controls,0.7422,✅ OK
+A034,Energy baseline audit and quick wins,"Cost, Waste & Resource Efficiency",SO4.2,Energy and Resource Efficiency,0.7885,✅ OK
+A035,Switch-off policy for idle running,"Cost, Waste & Resource Efficiency",SO4.2,Energy and Resource Efficiency,0.8292,✅ OK

@@ -1,0 +1,13 @@
+METRICS:
+- Actions evaluated: 80 actions were checked.
+- System Avg Top-1 similarity: average best-match similarity across actions is 0.671.
+- Low-confidence threshold: scores below 0.55 are treated as low-confidence.
+- % Low-confidence actions: 2.5% of actions are below the threshold.
+- Declared vs System mismatch %: 26.2% of system Top-1 matches differ from declared Primary/Secondary.
+- What to review next: check low-confidence and mismatched actions first (see expanders above).
+
+SUMMARY:
+Overall Snapshot: Actions=80; Avg Top-1=0.671; Low-confidence=2.5% (thr=0.55); Mismatch=26.2%
+Strengths (from data): SO1, SO3, SO2
+Risks / Misalignments (from data): Low-confidence=2.5%, mismatch=26.2%, examples=A038, A075
+Next-Quarter Focus: Review low-confidence actions and mismatched declared mappings (prioritize listed examples).
